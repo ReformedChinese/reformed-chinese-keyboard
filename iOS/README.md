@@ -10,11 +10,11 @@ A pop-up asking to download `reformed-chinese-keyboard-main.zip` will appear, ta
 
 ![Download ZIP pop-up](../media/iOS/iOS2.png)
 
-Next to Safari search field, tap the Downloads button
+Next to Safari search field, tap the **Downloads** button
 
 ![Downloads button](../media/iOS/iOS3.png)
 
-Tap **Downloads** in the pop-up
+In the pop-up, tap **Downloads**
 
 ![See Downloads](../media/iOS/iOS4.png)
 
@@ -36,125 +36,123 @@ Tap **Install**
 
 ![Install Hamster](../media/iOS/iOS8.png)
 
-Open 仓输入法 for the first time, you should see an initializing text ""
+### Step 3: Configure 仓输入法 Hamster
 
-### Step 3: Download Files to Phone
+Open 仓输入法 app for the first time and wait for the initialization「首次安装，输入法文件初始化中……」to finish
 
-Download all files from GitHub repository's **`iOS/`** folder including **`iOS/lua/`** except README.MD. It's very likely that downloading will append .txt extension to the original files, which if that's the case, simply rename files to remove .txt extension. You will need to enable show file extensions in order to verify and rename
+![Initializing](../media/iOS/iOS9.png)
 
-### Step 3: Move Files to Correct Location
+Return to Downloads folder and this time, tap your extracted `reformed-chinese-keyboard-main` folder
 
-```
-iOS/
-  lua/
-    reformed_commit_filter.lua
-    reformed_filter.lua
-  default.custom.yaml
-  luna_pinyin.dict.yaml
-  luna_pinyin.schema.yaml
-  reformed.dict.yaml
-  reformed.schema.yaml
-  rime.lua
-```
-仓输入法 Hamster installation automatically creates its own folder `Hamster` at **On My iPhone → Hamster**. Copy the contents of `iOS/` into **On My iPhone → Hamster → Rime**, exactly matching the GitHub folder structure:
-- Files in `iOS/` → `On My iPhone/Hamster/Rime/`
-- Files in `iOS/lua/` → `On My iPhone/Hamster/Rime/lua/`
+![Open extracted folder](../media/iOS/iOS10.png)
 
-When moving `default.custom.yaml` into `On My iPhone/Hamster/Rime/`, select **Replace** when prompted
+Tap `iOS` folder
 
-### Step 5: Deploy and Enable
+![Open iOS folder](../media/iOS/iOS11.png)
 
-- Open Hamster → RIME → **重新部署**
+Hold `Rime` folder and in the resulting pop-up, tap **Copy**
 
-### Step 6: Enable Keyboard
+![Hold Rime folder](../media/iOS/iOS12.png)
 
-iOS Settings → General → Keyboard → Keyboards → Add New Keyboard → **Hamster**
+![Copy](../media/iOS/iOS13.png)
 
-Now you can hold 🌐 button on your keyboard to select Hamster and begin typing 拼音 pinyin to output Reformed Chinese characters 🥳
+Continuously tap the **Back** button (<) until you reach **Browse** screen
 
+![Back](../media/iOS/iOS14.png)
 
-### Step 7:
+Tap **On My iPhone**
 
+![Back](../media/iOS/iOS15.png)
 
-> **Note:** Hamster availability varies by App Store region.
+Tap `Hamster` folder
 
-## Prerequisites
+![Hamster folder](../media/iOS/iOS16.png)
 
-Install **Hamster (倉輸入法)** from the App Store (search "Hamster" or "倉輸入法").
+Hold anywhere outside the subfolders. In the resulting pop-up, tap **Paste**
 
----
+![Paste](../media/iOS/iOS17.png)
 
-## Method 1: Download on iPhone via Safari (Recommended, no computer needed)
+In the new pop-up "Replace Existing Item", tap **Replace**
 
-### Step 1: Download the Repository
+![Replace](../media/iOS/iOS18.png)
 
-- Open **Safari** and go to the GitHub repository page
-- Tap **Code → Download ZIP**
-- The ZIP saves to your **Files** app (Downloads folder)
+Return to 仓输入法 app, scroll to bottom and tap **RIME**
 
-### Step 2: Extract and Copy Files
+![RIME](../media/iOS/iOS19.png)
 
-In the **Files** app:
-- Tap the downloaded ZIP to extract it
-- Navigate into the extracted folder → **`iOS/`**
-- Long-press one file, tap the others to select all six, then tap **Copy**:
-  - `reformed.schema.yaml`
-  - `reformed.dict.yaml`
-  - `rime.lua`
-  - `default.custom.yaml`
-  - `luna_pinyin.schema.yaml`
-  - `luna_pinyin.dict.yaml`
-- Navigate to **On My iPhone → Hamster → Rime/** and tap **Paste**
+Scroll to bottom here too and tap `重新部署` to redeploy
 
-Then for the Lua scripts:
-- Go back to the extracted **`iOS/lua/`** folder
-- Select and copy both:
-  - `reformed_filter.lua`
-  - `reformed_commit_filter.lua`
-- In **On My iPhone → Hamster → Rime/**, create a new folder named **`lua`**
-- Open it and tap **Paste**
+![重新部署](../media/iOS/iOS20.png)
 
-### Step 3: Deploy
+### Step 4: Add 仓输入法 to Keyboards
 
-- Open Hamster → **重新部署** (Redeploy)
+Open **Settings** app on your iPhone
 
-### Step 4: Enable Keyboard
+![Settings](../media/iOS/iOS21.png)
 
-- iOS Settings → General → Keyboard → Keyboards → Add New Keyboard → **Hamster**
-- Enable **Allow Full Access**
----
+Go to **General** → **Keyboard** → **Keyboards**. Tap **Add New Keyboard**
 
-## Quick Start Guide
+![Add New Keyboard](../media/iOS/iOS22.png)
 
-- **Switch keyboards**: Tap 🌐 globe icon
-- **Switch mode**: Tap Shift to toggle Chinese ⇄ English
-- **View candidates**: Tap numbers or swipe to select
+Scroll down to **Third-Party Keyboards** and tap `仓输入法`
+
+![Add 仓输入法](../media/iOS/iOS23.png)
+
+Under **Keyboards**, you should now see `Hamster — 仓输入法` listed
+
+![Hamster added](../media/iOS/iOS24.png)
+
+### Step 5: Verify 仓输入法 Hamster
+
+On your iPhone keyboard, hold the globe icon (**🌐**) at bottom-left corner
+
+![Globe](../media/iOS/iOS25.png)
+
+Select `Hamster — 仓输入法` in the pop-up
+
+![Select Hamster](../media/iOS/iOS26.png)
+
+Type some 拼音 Pinyin to verify you can output Reformed Chinese characters e.g. "buxiutie" for 不銹鉄, "shuangzhigong" for 双聀工, "shatanyi" for 沙湠椅. Tap the correct candidate characters to output
+
+![Input](../media/iOS/iOS27.png)
+
+![Output](../media/iOS/iOS28.png)
+
+If you're able to output Reformed Chinese characters such as in screenshot above, CONGRATULATIONS! You have verified you can type Reformed Chinese characters, here's a [list of other Reformed characters](https://docs.google.com/spreadsheets/d/1lK39EUCqPZukM4NCPzidQg1L0zzKc6zavR6WR9Z6XZQ/) you can try typing 🥳 Woo!
 
 ## Toggling Lookalike Characters
 
-While typing, access the keyboard menu and find:
-- **Use Lookalikes** (使用形似字) — Toggle lookalike substitution (Default: ON)
-- **Indicate Lookalikes** (標示形似字) — Show ᴸ marker after lookalikes (Default: OFF)
+Reformed Chinese keyboard can optionally output similar-looking characters or variants to substitute some Reformed characters that lack Unicode support and thus wouldn't display e.g. 亀 for [⿱⺈⿻口电](https://glyphwiki.org/glyph/u2ffb-u20ba5-u7535.svg) (Traditional: 龜)、誏 for [⿰訁上]( https://glyphwiki.org/glyph/u33069-uk.svg) (Traditional: 讓)、㒷 for [⿱丿㒷]( https://glyphwiki.org/glyph/u2a94c-var-002.svg) (Traditional: 興)
 
-## Troubleshooting
+To toggle lookalike features:
 
-**Hamster not in App Store?**
-- Availability varies by region; try another platform
+1. With `Hamster — 仓输入法` selected, tap **®** at top-left of keyboard
 
-**Files not syncing?**
-- Check iCloud storage and that iCloud Drive is enabled; wait a few minutes
+![R](../media/iOS/iOS29.png)
 
-**Characters not converting to Reformed?**
-- Open Hamster → 重新部署 (Redeploy)
-- Verify all files are present in the Hamster folder
+2. Tap **Switcher** in the drop-down
 
-**Files have a `.txt` extension after downloading?**
-- GitHub sometimes adds `.txt` to downloaded files. You must rename each file to remove the `.txt` extension before copying to Hamster.
-- On iPhone: tap the file → rename, then delete the `.txt` at the end. iOS may warn about changing the extension — confirm the change.
+![Switcher](../media/iOS/iOS30.png)
 
-**Keyboard not appearing?**
-- Settings → General → Keyboard → Keyboards → confirm Hamster is added with Allow Full Access
+3. In top bar, tap **L / I**
 
----
+![L / I](../media/iOS/iOS31.png)
 
-**Need help?** Open an issue on GitHub.
+4. Scroll top bar right until you see **Lookalikes ON** and **Indicate lookalikes OFF**
+
+![**Lookalikes ON** and **Indicate lookalikes OFF**](../media/iOS/iOS32.png)
+
+![Toggleable](../media/iOS/iOS33.png)
+
+`ON`/`OFF` indicate what is currently enabled or disabled. Tap **Lookalikes** or **Indicate lookalikes** to toggle corresponding feature
+
+![ON/OFF](../media/iOS/iOS34.png)
+
+5. Enable or Disable:
+   - **Lookalikes** (Default `ON`): If `OFF`, outputs corresponding Traditional characters instead. In cases where I couldn't find a suitable lookalike, will output Traditional regardless
+
+      ![Lookalikes](../media/iOS/iOS35.png)
+
+   - **Indicate Lookalikes** (Default `OFF`): Shows `ᴸ` marker after each lookalike. **Requires** `Lookalikes ON` to function
+
+      ![Indicate Lookalikes](../media/iOS/iOS36.png)

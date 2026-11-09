@@ -140,7 +140,7 @@ To toggle lookalike features:
 
 4. Scroll top bar right until you see **Lookalikes ON** and **Indicate lookalikes OFF**
 
-![**Lookalikes ON** and **Indicate lookalikes OFF**](../media/iOS/iOS32.png)
+![Lookalikes, Indicate lookalikes](../media/iOS/iOS32.png)
 
 ![Toggleable](../media/iOS/iOS33.png)
 

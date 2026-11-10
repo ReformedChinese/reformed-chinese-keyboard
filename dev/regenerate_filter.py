@@ -193,10 +193,10 @@ return reformed_filter
 
 # Write the Lua file to all platform lua/ folders
 platform_lua_dirs = [
-    '../Android/lua/reformed_filter.lua',
-    '../iOS/lua/reformed_filter.lua',
+    '../android/lua/reformed_filter.lua',
+    '../iOS/Rime/lua/reformed_filter.lua',
     '../macOS/lua/reformed_filter.lua',
-    '../Windows/lua/reformed_filter.lua',
+    '../windows/lua/reformed_filter.lua',
 ]
 for path in platform_lua_dirs:
     with open(path, 'w', encoding='utf-8') as f:

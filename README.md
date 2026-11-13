@@ -10,9 +10,9 @@ Reformed Chinese Pinyin Input Keyboard is available for:
 
 Setup takes about 5 minutes or less, I wrote their setup guides to be super easy to follow.
 
-## 什庅是改革字 What is Reformed Chinese characters?
+## 什庅是改革字 What are Reformed Chinese characters?
 
-改革字 Reformed Chinese characters is my take on a unifying middle-ground alternative to Simplified and Traditional Chinese that combines the best of both sets while also drawing inspirations from historical Chinese 異體字 variants, 1935 第一批簡體字 Republic of China simplifications, 日本新字體 Japanese Shinjitai, 1969 Singapore simplifications, 1967 and 1981 South Korea hanja simplifications, 1977 二簡字 Second Round Simplified Chinese, and various 略字 shorthands found throughout the 漢字文化圈 Sinosphere including Vietnam. Reformed Chinese characters adhere to the following principles:
+改革字 Reformed Chinese characters are my take on a unifying middle-ground alternative to Simplified and Traditional Chinese that combines the best of both sets while also drawing inspirations from historical Chinese 異體字 variants, 1935 第一批簡體字 Republic of China simplifications, 日本新字體 Japanese Shinjitai, 1969 Singapore simplifications, 1967 and 1981 South Korea hanja simplifications, 1977 二簡字 Second Round Simplified Chinese, and various 略字 shorthands found throughout the 漢字文化圈 Sinosphere including Vietnam. Reformed Chinese characters adhere to the following principles:
 - Overlap (e.g. 会、来、点 in both Simplified and Shinjitai)
 - Resemblance to Traditional (e.g. 齊→斉、關→関)
 - Historicity (e.g. 農→莀, variant recorded in 宋 Song dynasty dictionary 古文四聲韻 *Guwen Sisheng Yun*)

@@ -2,13 +2,23 @@
 -- Converts Traditional characters to Reformed equivalents
 -- With optional lookalike fallbacks for characters without Unicode support
 
--- Archaic variants to skip entirely (38 mappings)
+-- Archaic variants to skip entirely (134 mappings)
 -- These appear in dictionary but we want only the modern forms
 local archaic_skip = {
-  ["佈"] = true, ["僞"] = true, ["児"] = true, ["厼"] = true, ["叁"] = true, ["叄"] = true, ["叅"] = true, ["壌"] = true, ["嬢"] = true, ["孃"] = true,
-  ["尒"] = true, ["尓"] = true, ["峯"] = true, ["弌"] = true, ["弎"] = true, ["弐"] = true, ["渋"] = true, ["溼"] = true, ["澁"] = true, ["牀"] = true,
-  ["癡"] = true, ["綫"] = true, ["緻"] = true, ["羣"] = true, ["脣"] = true, ["薰"] = true, ["衆"] = true, ["覈"] = true, ["譲"] = true, ["让"] = true,
-  ["豔"] = true, ["貍"] = true, ["醸"] = true, ["鍁"] = true, ["飇"] = true, ["飈"] = true, ["飊"] = true, ["麪"] = true,
+  ["両"] = true, ["乗"] = true, ["亜"] = true, ["仏"] = true, ["佈"] = true, ["価"] = true, ["僞"] = true, ["児"] = true, ["円"] = true, ["写"] = true,
+  ["剰"] = true, ["労"] = true, ["効"] = true, ["勅"] = true, ["勧"] = true, ["勲"] = true, ["単"] = true, ["厳"] = true, ["厼"] = true, ["叁"] = true,
+  ["叄"] = true, ["叅"] = true, ["収"] = true, ["営"] = true, ["図"] = true, ["圏"] = true, ["圧"] = true, ["塁"] = true, ["塩"] = true, ["壊"] = true,
+  ["壌"] = true, ["壮"] = true, ["壱"] = true, ["奨"] = true, ["嬢"] = true, ["孃"] = true, ["寝"] = true, ["将"] = true, ["尒"] = true, ["尓"] = true,
+  ["峯"] = true, ["巻"] = true, ["帰"] = true, ["広"] = true, ["廃"] = true, ["弌"] = true, ["弎"] = true, ["弐"] = true, ["弾"] = true, ["従"] = true,
+  ["悩"] = true, ["悪"] = true, ["懐"] = true, ["戦"] = true, ["払"] = true, ["抜"] = true, ["拝"] = true, ["拠"] = true, ["拡"] = true, ["挙"] = true,
+  ["挿"] = true, ["捜"] = true, ["揺"] = true, ["摂"] = true, ["栄"] = true, ["桜"] = true, ["楽"] = true, ["様"] = true, ["権"] = true, ["歓"] = true,
+  ["殻"] = true, ["気"] = true, ["渋"] = true, ["渓"] = true, ["満"] = true, ["溼"] = true, ["滝"] = true, ["澁"] = true, ["牀"] = true, ["犠"] = true,
+  ["猟"] = true, ["獣"] = true, ["癡"] = true, ["発"] = true, ["稲"] = true, ["穏"] = true, ["竜"] = true, ["綫"] = true, ["総"] = true, ["緻"] = true,
+  ["縦"] = true, ["繊"] = true, ["羣"] = true, ["聴"] = true, ["脣"] = true, ["脳"] = true, ["臓"] = true, ["舎"] = true, ["舗"] = true, ["荘"] = true,
+  ["蔵"] = true, ["薬"] = true, ["薰"] = true, ["蛍"] = true, ["衆"] = true, ["装"] = true, ["覇"] = true, ["覈"] = true, ["観"] = true, ["謡"] = true,
+  ["譲"] = true, ["让"] = true, ["豔"] = true, ["貍"] = true, ["逓"] = true, ["遅"] = true, ["醸"] = true, ["鉱"] = true, ["鍁"] = true, ["闘"] = true,
+  ["陥"] = true, ["隠"] = true, ["隷"] = true, ["霊"] = true, ["顕"] = true, ["飇"] = true, ["飈"] = true, ["飊"] = true, ["騒"] = true, ["髪"] = true,
+  ["鴬"] = true, ["鶏"] = true, ["麪"] = true, ["黙"] = true,
 }
 
 local suppress_compounds = {

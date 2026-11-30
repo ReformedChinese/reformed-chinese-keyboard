@@ -45,8 +45,8 @@ archaic_variants = {
     '飈', '飊', '飇', '鍁',
     # Financial numeral variants of 三 "san" (prefer Reformed 参, from 參); never show as candidates
     '叁', '叄', '叅', '弎',
-    # Archaic/variant duplicates of 爾→尔 (尒/厼), 兒 (児, kept as-is), 貳→弍 (弐), 壹→㐊 (弌)
-    '尒', '厼', '児', '弐', '弌',
+    # Archaic/variant duplicates of 爾→尔 (尒/厼/尓), 兒 (児, kept as-is), 貳→弍 (弐), 壹→㐊 (弌)
+    '尒', '厼', '尓', '児', '弐', '弌',
     # Archaic/variant duplicates of 澀→涩
     '渋', '澁'
 }

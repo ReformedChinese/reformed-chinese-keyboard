@@ -2,13 +2,13 @@
 -- Converts Traditional characters to Reformed equivalents
 -- With optional lookalike fallbacks for characters without Unicode support
 
--- Archaic variants to skip entirely (37 mappings)
+-- Archaic variants to skip entirely (38 mappings)
 -- These appear in dictionary but we want only the modern forms
 local archaic_skip = {
   ["佈"] = true, ["僞"] = true, ["児"] = true, ["厼"] = true, ["叁"] = true, ["叄"] = true, ["叅"] = true, ["壌"] = true, ["嬢"] = true, ["孃"] = true,
-  ["尒"] = true, ["峯"] = true, ["弌"] = true, ["弎"] = true, ["弐"] = true, ["渋"] = true, ["溼"] = true, ["澁"] = true, ["牀"] = true, ["癡"] = true,
-  ["綫"] = true, ["緻"] = true, ["羣"] = true, ["脣"] = true, ["薰"] = true, ["衆"] = true, ["覈"] = true, ["譲"] = true, ["让"] = true, ["豔"] = true,
-  ["貍"] = true, ["醸"] = true, ["鍁"] = true, ["飇"] = true, ["飈"] = true, ["飊"] = true, ["麪"] = true,
+  ["尒"] = true, ["尓"] = true, ["峯"] = true, ["弌"] = true, ["弎"] = true, ["弐"] = true, ["渋"] = true, ["溼"] = true, ["澁"] = true, ["牀"] = true,
+  ["癡"] = true, ["綫"] = true, ["緻"] = true, ["羣"] = true, ["脣"] = true, ["薰"] = true, ["衆"] = true, ["覈"] = true, ["譲"] = true, ["让"] = true,
+  ["豔"] = true, ["貍"] = true, ["醸"] = true, ["鍁"] = true, ["飇"] = true, ["飈"] = true, ["飊"] = true, ["麪"] = true,
 }
 
 local suppress_compounds = {
